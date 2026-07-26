@@ -1,0 +1,15 @@
+scikit-learn==1.8.0
+pandas==3.0.2
+numpy==2.4.4
+joblib==1.5.3
+scipy
+matplotlib
+
+# optional, for SHAP analysis (needs internet to install; see src/shap_analysis.py)
+# shap
+
+# optional, for MLflow deployment (see mlflow_deploy/)
+# mlflow>=2.14,<3
+# fastapi>=0.110
+# uvicorn>=0.29
+# pydantic>=2
