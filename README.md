@@ -49,20 +49,20 @@ requirements.txt
 
 ## Quickstart
 
-```bash
-git clone <this-repo-url>
-cd mcd-macrocycle-models
+
+git clone git@github.com:SureshGXAI/Prediction_Model_for_Macrocycle_Bioactivity.git
+cd Prediction_Model_for_Macrocycle_Bioactivity
 pip install -r requirements.txt
 
 # re-run the full pipeline from scratch:
-python3 src/process_and_merge_data.py --all-csv data/All.csv --bio-csv data/Biological_Activities.csv --out-dir data/
-python3 src/pipeline.py
-python3 src/interpret.py
-python3 src/make_figures.py
+python3 process_and_merge_data.py --all-csv data/All.csv --bio-csv data/Biological_Activities.csv --out-dir data/
+python3 pipeline.py
+python3 interpret.py
+python3 make_figures.py
 
 # score compounds already in the dataset:
-python3 src/predict.py --list
-python3 src/predict.py --endpoint IC50 --target "GTPase KRas" --mcd-ids MCD20689,MCD20700
+python3 predict.py --list
+python3 predict.py --endpoint IC50 --target "GTPase KRas" --mcd-ids MCD20689,MCD20700
 
 
 The `models/`, `results/`, and `figures/` directories already contain the
