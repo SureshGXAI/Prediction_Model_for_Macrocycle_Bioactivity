@@ -51,7 +51,9 @@ requirements.txt
 
 
 git clone git@github.com:SureshGXAI/Prediction_Model_for_Macrocycle_Bioactivity.git
+
 cd Prediction_Model_for_Macrocycle_Bioactivity
+
 pip install -r requirements.txt
 
 # re-run the full pipeline from scratch:
