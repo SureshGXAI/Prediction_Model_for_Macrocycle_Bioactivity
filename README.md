@@ -27,17 +27,16 @@ dataset (MCD).
 data/                        raw + merged datasets
   All.csv                      raw: 50,654 compounds, SMILES + 50 descriptors
   Biological_Activities.csv    raw: 99,014 activity records
-  merged_all_endpoints.csv     cleaned, merged, deduplicated (output of src/process_and_merge_data.py)
+  merged_all_endpoints.csv     cleaned, merged, deduplicated (output of process_and_merge_data.py)
   target_candidates.csv        targets with >=30 compounds per endpoint
 
-src/                          all pipeline code
-  process_and_merge_data.py    Step 1: raw CSVs -> merged_all_endpoints.csv
-  pipeline.py                  Step 2: train the 50 target models (5-fold CV)
-  interpret.py                 Step 3a: permutation importance for all 50 models
-  shap_analysis.py             Step 3b: TRUE SHAP analysis (needs `pip install shap`)
-  make_figures.py              Step 4: leaderboard / importance / predicted-vs-actual plots
-  make_toc_graphic.py          generates figures/TOC_graphic.png
-  predict.py                   CLI to score compounds already in the dataset
+process_and_merge_data.py    Step 1: raw CSVs -> merged_all_endpoints.csv
+pipeline.py                  Step 2: train the 50 target models (5-fold CV)
+interpret.py                 Step 3a: permutation importance for all 50 models
+shap_analysis.py             Step 3b: TRUE SHAP analysis (needs `pip install shap`)
+make_figures.py              Step 4: leaderboard / importance / predicted-vs-actual plots
+make_toc_graphic.py          generates figures/TOC_graphic.png
+predict.py                   CLI to score compounds already in the dataset
 
 models/                       50 trained model bundles (.joblib)
 results/                      model_results_final.csv, feature_importance_all_models.csv
@@ -56,7 +55,7 @@ cd Prediction_Model_for_Macrocycle_Bioactivity
 
 pip install -r requirements.txt
 
-# re-run the full pipeline from scratch:
+# run the full pipeline from scratch:
 python3 process_and_merge_data.py --all-csv data/All.csv --bio-csv data/Biological_Activities.csv --out-dir data/
 python3 pipeline.py
 python3 interpret.py
