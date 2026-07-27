@@ -8,8 +8,8 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.metrics import r2_score, mean_squared_error
 from scipy.stats import spearmanr
 
-merged = pd.read_csv("merged_all_endpoints.csv")
-candidates = pd.read_csv("target_candidates.csv")
+merged = pd.read_csv("../data/merged_all_endpoints.csv")
+candidates = pd.read_csv("../data/target_candidates.csv")
 
 DESC_COLS = [c for c in merged.columns if c not in
              ['MCD_ID','Target','A_type','A_value','M_type','SMILES','InChI Key','Molecular Formula','Max_Phase']]

@@ -54,16 +54,16 @@ git clone <this-repo-url>
 cd mcd-macrocycle-models
 pip install -r requirements.txt
 
-# (optional) re-run the full pipeline from scratch:
-python src/process_and_merge_data.py --all-csv data/All.csv --bio-csv data/Biological_Activities.csv --out-dir data/
-python src/pipeline.py
-python src/interpret.py
-python src/make_figures.py
+# re-run the full pipeline from scratch:
+python3 src/process_and_merge_data.py --all-csv data/All.csv --bio-csv data/Biological_Activities.csv --out-dir data/
+python3 src/pipeline.py
+python3 src/interpret.py
+python3 src/make_figures.py
 
 # score compounds already in the dataset:
-python src/predict.py --list
-python src/predict.py --endpoint IC50 --target "GTPase KRas" --mcd-ids MCD20689,MCD20700
-```
+python3 src/predict.py --list
+python3 src/predict.py --endpoint IC50 --target "GTPase KRas" --mcd-ids MCD20689,MCD20700
+
 
 The `models/`, `results/`, and `figures/` directories already contain the
 outputs of a full pipeline run, so you don't need to retrain anything to
@@ -90,25 +90,6 @@ extending them.
   chemical series but should not be trusted to extrapolate to a novel
   scaffold**. Flag predictions on structurally unusual compounds as low
   confidence.
-
-## Environment constraint this repo was built under
-
-The sandbox used to build these models had **no internet access**, so
-RDKit, XGBoost, SHAP, and MLflow could not be installed there. Concretely:
-
-- Models use the *precomputed* descriptors already in `All.csv` rather
-  than fingerprints computed fresh from SMILES (scikit-learn
-  `HistGradientBoostingRegressor` was used in place of XGBoost).
-- **New, external SMILES cannot be scored by `predict.py` directly** — you
-  need to regenerate the same 50 descriptor columns (via RDKit or
-  whatever pipeline produced `All.csv`) for any brand-new compound first.
-- `src/interpret.py` (permutation importance) was used in place of real
-  SHAP. `src/shap_analysis.py` contains genuine SHAP code
-  (`TreeExplainer`/`LinearExplainer`) ready to run once you `pip install
-  shap` — the saved `.joblib` models are plain scikit-learn objects, fully
-  compatible.
-- `mlflow_deploy/` is untested in this sandbox for the same reason — see
-  `mlflow_deploy/README_MLflow.md` for setup instructions.
 
 ## License
 

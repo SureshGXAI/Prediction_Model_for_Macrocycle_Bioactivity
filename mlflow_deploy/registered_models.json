@@ -1,0 +1,252 @@
+{
+  "EC50::Hepatitis C virus": {
+    "registered_model_name": "macrocycle_EC50_Hepatitis_C_virus",
+    "run_id": "3e4f0aceab674e34beeec8e98b698f7a",
+    "cv_r2": 0.437
+  },
+  "EC50::MC1R": {
+    "registered_model_name": "macrocycle_EC50_MC1R",
+    "run_id": "802064d4a6d74d8195a9fe81d33d6096",
+    "cv_r2": 0.657
+  },
+  "EC50::MC4R": {
+    "registered_model_name": "macrocycle_EC50_MC4R",
+    "run_id": "d6107749b2b34a309754a38786ab0414",
+    "cv_r2": 0.51
+  },
+  "EC50::Stimulator of interferon genes protein": {
+    "registered_model_name": "macrocycle_EC50_Stimulator_of_interferon_genes_protein",
+    "run_id": "89f0681ae793432fb73759a3ca526164",
+    "cv_r2": -0.013
+  },
+  "EC50::MC3R": {
+    "registered_model_name": "macrocycle_EC50_MC3R",
+    "run_id": "7fc9469ddd6c4e5b91ac6f8945ea213a",
+    "cv_r2": 0.355
+  },
+  "EC50::Human immunodeficiency virus 1": {
+    "registered_model_name": "macrocycle_EC50_Human_immunodeficiency_virus_1",
+    "run_id": "005fb54687bc4e1b8c4cd547878bc2f7",
+    "cv_r2": 0.632
+  },
+  "EC50::MC5R": {
+    "registered_model_name": "macrocycle_EC50_MC5R",
+    "run_id": "2e903c411adf498c900fceacc5f68c47",
+    "cv_r2": 0.239
+  },
+  "EC50::OXTR": {
+    "registered_model_name": "macrocycle_EC50_OXTR",
+    "run_id": "3a774a18c200484cb5ff1751e8025b0e",
+    "cv_r2": 0.513
+  },
+  "EC50::AVPR1B": {
+    "registered_model_name": "macrocycle_EC50_AVPR1B",
+    "run_id": "277e7d9b49e84a50822729d60ef0068d",
+    "cv_r2": 0.442
+  },
+  "EC50::AVPR2": {
+    "registered_model_name": "macrocycle_EC50_AVPR2",
+    "run_id": "85324ba51b714211ac87ecbc852da155",
+    "cv_r2": 0.835
+  },
+  "IC50::Induced myeloid leukemia cell differentiation protein Mcl-1/Bcl-2-like protein 11": {
+    "registered_model_name": "macrocycle_IC50_Induced_myeloid_leukemia_cell_differentiation_protein_Mcl_1_Bcl_2_like_protein_11",
+    "run_id": "75a7d30ce4c14f6e93ba0ee2e9956495",
+    "cv_r2": 0.654
+  },
+  "IC50::GTPase KRas": {
+    "registered_model_name": "macrocycle_IC50_GTPase_KRas",
+    "run_id": "f99ebe8669024842a20adb4741bc4c04",
+    "cv_r2": 0.217
+  },
+  "IC50::Plasmodium falciparum": {
+    "registered_model_name": "macrocycle_IC50_Plasmodium_falciparum",
+    "run_id": "e4a005eaeb854863bed49f131f80c727",
+    "cv_r2": 0.554
+  },
+  "IC50::HDAC1": {
+    "registered_model_name": "macrocycle_IC50_HDAC1",
+    "run_id": "699f0f8ecf9f4c9794f88f01dcd37f1a",
+    "cv_r2": 0.427
+  },
+  "IC50::MCF7": {
+    "registered_model_name": "macrocycle_IC50_MCF7",
+    "run_id": "5cc0620128714a2ba28b795077aef9be",
+    "cv_r2": 0.462
+  },
+  "IC50::A549": {
+    "registered_model_name": "macrocycle_IC50_A549",
+    "run_id": "6752622682814496a20781bed1bff8c5",
+    "cv_r2": 0.474
+  },
+  "IC50::HeLa": {
+    "registered_model_name": "macrocycle_IC50_HeLa",
+    "run_id": "6f0a6663a1334a25a586d21ac5b05868",
+    "cv_r2": 0.552
+  },
+  "IC50::HDAC6": {
+    "registered_model_name": "macrocycle_IC50_HDAC6",
+    "run_id": "1e1f1b1ec523432f88be119e32d186bd",
+    "cv_r2": 0.282
+  },
+  "IC50::SSTR2": {
+    "registered_model_name": "macrocycle_IC50_SSTR2",
+    "run_id": "34525c9cd9994432bc5cb0dd7c6b5c78",
+    "cv_r2": 0.455
+  },
+  "IC50::SSTR3": {
+    "registered_model_name": "macrocycle_IC50_SSTR3",
+    "run_id": "e0707d78854145278085a3245c7c1a1b",
+    "cv_r2": 0.445
+  },
+  "Kd::Rattus norvegicus": {
+    "registered_model_name": "macrocycle_Kd_Rattus_norvegicus",
+    "run_id": "10511ffe1226495998c093b4d6e6a2f7",
+    "cv_r2": 0.131
+  },
+  "Kd::AVPR1A": {
+    "registered_model_name": "macrocycle_Kd_AVPR1A",
+    "run_id": "7e12ccbaa2c0402e8a2cb37dcff40e10",
+    "cv_r2": 0.312
+  },
+  "Kd::OXTR": {
+    "registered_model_name": "macrocycle_Kd_OXTR",
+    "run_id": "f3d88cb97c204293a8819be227aebe16",
+    "cv_r2": -0.004
+  },
+  "Kd::MC4R": {
+    "registered_model_name": "macrocycle_Kd_MC4R",
+    "run_id": "143a0b569e944d11b91839b6b6d86955",
+    "cv_r2": 0.374
+  },
+  "Kd::Mitogen-activated protein kinase kinase kinase 5": {
+    "registered_model_name": "macrocycle_Kd_Mitogen_activated_protein_kinase_kinase_kinase_5",
+    "run_id": "e0c8fecdfb904583a6f9649ef94808ac",
+    "cv_r2": 0.35
+  },
+  "Kd::Peptidyl-prolyl cis-trans isomerase A": {
+    "registered_model_name": "macrocycle_Kd_Peptidyl_prolyl_cis_trans_isomerase_A",
+    "run_id": "2b4e0985873b4ef49e588f3593d9386f",
+    "cv_r2": 0.508
+  },
+  "Kd::Peptidyl-prolyl cis-trans isomerase B": {
+    "registered_model_name": "macrocycle_Kd_Peptidyl_prolyl_cis_trans_isomerase_B",
+    "run_id": "78d6628364df44a3b12203670d9d4523",
+    "cv_r2": 0.256
+  },
+  "Kd::MC3R": {
+    "registered_model_name": "macrocycle_Kd_MC3R",
+    "run_id": "fed4483d00e6417d9672602e6f89eab6",
+    "cv_r2": 0.459
+  },
+  "Kd::AVPR2": {
+    "registered_model_name": "macrocycle_Kd_AVPR2",
+    "run_id": "6653598144bd46689448082aaf20a996",
+    "cv_r2": 0.605
+  },
+  "Kd::AVPR1B": {
+    "registered_model_name": "macrocycle_Kd_AVPR1B",
+    "run_id": "93f5dbfe65aa404bbf649a34437c70e0",
+    "cv_r2": 0.265
+  },
+  "Ki::MC4R": {
+    "registered_model_name": "macrocycle_Ki_MC4R",
+    "run_id": "70067b667dad450f95ad5c323f4fe6f9",
+    "cv_r2": 0.573
+  },
+  "Ki::OPRM1": {
+    "registered_model_name": "macrocycle_Ki_OPRM1",
+    "run_id": "3876e0cdce5a4a9d8161dec786dd85ef",
+    "cv_r2": 0.573
+  },
+  "Ki::KLKB1": {
+    "registered_model_name": "macrocycle_Ki_KLKB1",
+    "run_id": "9cf41168f9994c6c893ec1154fe459c0",
+    "cv_r2": 0.474
+  },
+  "Ki::GHSR": {
+    "registered_model_name": "macrocycle_Ki_GHSR",
+    "run_id": "ab630b63f9264e11960db6fff1cfbb48",
+    "cv_r2": 0.308
+  },
+  "Ki::F11": {
+    "registered_model_name": "macrocycle_Ki_F11",
+    "run_id": "a3d3775c75214c7da7a6a3f261d8504f",
+    "cv_r2": 0.441
+  },
+  "Ki::MC1R": {
+    "registered_model_name": "macrocycle_Ki_MC1R",
+    "run_id": "b460496be7ab4206bded160321023ed7",
+    "cv_r2": 0.726
+  },
+  "Ki::OPRD1": {
+    "registered_model_name": "macrocycle_Ki_OPRD1",
+    "run_id": "38680c0ab17c49d5b442fdaa61eab83b",
+    "cv_r2": 0.424
+  },
+  "Ki::NS3": {
+    "registered_model_name": "macrocycle_Ki_NS3",
+    "run_id": "fb94128d60d64d57b63c75be5a782aad",
+    "cv_r2": 0.684
+  },
+  "Ki::F9": {
+    "registered_model_name": "macrocycle_Ki_F9",
+    "run_id": "1768d9ea801d40c898685ff0d274cebc",
+    "cv_r2": 0.472
+  },
+  "Ki::OPRK1": {
+    "registered_model_name": "macrocycle_Ki_OPRK1",
+    "run_id": "83b1c74d09b247a4a0d1fa40a8bcc6f0",
+    "cv_r2": 0.452
+  },
+  "Potency::TDP1": {
+    "registered_model_name": "macrocycle_Potency_TDP1",
+    "run_id": "0894ec20db144711842313db2a21f125",
+    "cv_r2": 0.384
+  },
+  "Potency::GNAS": {
+    "registered_model_name": "macrocycle_Potency_GNAS",
+    "run_id": "e985dd2c26ba4d3d9a0fe3a9770a929a",
+    "cv_r2": -0.07
+  },
+  "Potency::ATXN2": {
+    "registered_model_name": "macrocycle_Potency_ATXN2",
+    "run_id": "17ceb633d3fd4017ad74659545ad328f",
+    "cv_r2": 0.212
+  },
+  "Potency::GMNN": {
+    "registered_model_name": "macrocycle_Potency_GMNN",
+    "run_id": "81ccb41738c641dbb308f685dbe4f74f",
+    "cv_r2": -0.019
+  },
+  "Potency::SMAD3": {
+    "registered_model_name": "macrocycle_Potency_SMAD3",
+    "run_id": "0089ba5280e245a1824ce3ac6006daec",
+    "cv_r2": 0.455
+  },
+  "Potency::ATAD5": {
+    "registered_model_name": "macrocycle_Potency_ATAD5",
+    "run_id": "6eef60271ec640fa9a6c3f738015aa6d",
+    "cv_r2": -0.185
+  },
+  "Potency::GLP1R": {
+    "registered_model_name": "macrocycle_Potency_GLP1R",
+    "run_id": "1cbc1447a2da4e1780ebc8f589c8051d",
+    "cv_r2": 0.09
+  },
+  "Potency::APEX1": {
+    "registered_model_name": "macrocycle_Potency_APEX1",
+    "run_id": "3c76d85c760240eb864b5c913b1db5f3",
+    "cv_r2": -0.019
+  },
+  "Potency::POLI": {
+    "registered_model_name": "macrocycle_Potency_POLI",
+    "run_id": "129eb24e9a8946c59992e57cc8f54dcd",
+    "cv_r2": -0.186
+  },
+  "Potency::USP1": {
+    "registered_model_name": "macrocycle_Potency_USP1",
+    "run_id": "a0b89d85410144678e58c463051832d4",
+    "cv_r2": 0.345
+  }
+}

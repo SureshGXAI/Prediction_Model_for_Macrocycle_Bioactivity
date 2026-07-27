@@ -36,9 +36,9 @@ from mlflow.models.signature import infer_signature
 
 from wrapper import MacrocyclePotencyModel
 
-MODELS_DIR = "models"
-RESULTS_CSV = "model_results_final.csv"
-DATA_CSV = "merged_all_endpoints.csv"
+MODELS_DIR = "../models"
+RESULTS_CSV = "../models/model_results_final.csv"
+DATA_CSV = "../models/merged_all_endpoints.csv"
 EXPERIMENT_NAME = "macrocycle_potency_models"
 
 DESC_COLS_EXCLUDE = {"MCD_ID", "Target", "A_type", "A_value", "M_type",
@@ -62,7 +62,7 @@ def main():
 
     for _, row in res.iterrows():
         ep, targ = row["endpoint"], row["target"]
-        fname = f"{ep}_{targ}".replace("/", "-").replace(" ", "_")[:150] + ".joblib"
+        fname = f"models-{ep}_{targ}".replace("/", "-").replace(" ", "_")[:150] + ".joblib"
         bundle = joblib.load(os.path.join(MODELS_DIR, fname))
 
         wrapper = MacrocyclePotencyModel(
