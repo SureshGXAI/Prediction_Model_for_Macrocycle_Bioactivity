@@ -58,7 +58,9 @@ pip install -r requirements.txt
 # run the full pipeline from scratch:
 python3 process_and_merge_data.py --all-csv data/All.csv --bio-csv data/Biological_Activities.csv --out-dir data/
 python3 pipeline.py
+
 python3 interpret.py
+
 python3 make_figures.py
 
 # score compounds already in the dataset:
